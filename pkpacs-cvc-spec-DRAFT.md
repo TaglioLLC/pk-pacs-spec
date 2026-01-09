@@ -4,25 +4,23 @@ Version 1.0.4
 November 20, 2025
 
 
-
 # Copyright Notice
 
 Copyright 2025 Taglio LLC Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.
 
-# Card Verifiable Certificate
+# PK-PACS Card Verifiable Certificate
 
-This document specifies the **PK-PACS Card Verifiable Certificate (CVC)**, a compact certificate profile defined in ASN.1 and based on standard data elements and commands defined in the ISO/ 7816 series of standard.
+This document specifies the **PK-PACS Card Verifiable Certificate (CVC)**, a compact certificate profile defined in ASN.1 and based on standard data elements and commands defined in the ISO/IEC 7816 series of standard.
 
 PK-PACS CVC is analogous in structure to EAC-CVC certificate profile used in ePassports and eID Cards. PK-PACS CVC follows the same two-level ASN.1 structure (`CVCertificate` and `CertificateBody`) as the EAC-CVC, but defines its own Application-profile and certificate fields optimized for PK-PACS use.
 
 # References:
-**EAC-CVC**: BSI TR-03110-3 (Advanced Security Mechanisms for Machine Readable Travel Documents)
-ICAO Doc 9303 Part 11 (Same as BSI
-PK-PACS is analogous to EAC-CVC used in Passports and specified in BSI TR-03110-3  and ICAO Doc 9303 Part 11. (Advanced Security Mechanisms for Machine Readable Travel Documents).
-**7816-4**: 7816-4:2020 Part 4:  - Identification cards — Integrated circuit cards —Organization, security and commands
+- **EAC-CVC** -  BSI TR-03110-3 - Advanced Security Mechanisms for Machine Readable Travel Documents
+- **ICAO Doc 9303 Part 11** Same as BSI
+- **7816-4**: 7816-4:2020 Part 4:  - Identification cards — Integrated circuit cards —Organization, security and commands
 for interchange
-**7816-6:** ISO/IEC 7816-6:2023  - Identification cards — Integrated circuit cards — Part 6: Interindustry data elements for interchange
-**7816-9**   7816-19:2017 - Identification cards — Integrated circuit cards — Part 9: Commands for card management
+- **7816-6:** ISO/IEC 7816-6:2023  - Identification cards — Integrated circuit cards — Part 6: Interindustry data elements for interchange
+- **7816-9**   7816-19:2017 - Identification cards — Integrated circuit cards — Part 9: Commands for card management
 
 The PK-PACS CVC:
 
