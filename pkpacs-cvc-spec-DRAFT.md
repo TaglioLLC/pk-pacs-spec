@@ -15,7 +15,7 @@ This document specifies the **PK-PACS Card Verifiable Certificate (CVC)**, a com
 
 PK-PACS CVC is analogous in structure to EAC-CVC certificate profile used in ePassports and eID Cards. PK-PACS CVC follows the same two-level ASN.1 structure (`CVCertificate` and `CertificateBody`) as the EAC-CVC, but defines its own Application-profile and certificate fields optimized for PK-PACS use.
 
-#References#:
+# References:
 **EAC-CVC**: BSI TR-03110-3 (Advanced Security Mechanisms for Machine Readable Travel Documents)
 ICAO Doc 9303 Part 11 (Same as BSI
 PK-PACS is analogous to EAC-CVC used in Passports and specified in BSI TR-03110-3  and ICAO Doc 9303 Part 11. (Advanced Security Mechanisms for Machine Readable Travel Documents).
