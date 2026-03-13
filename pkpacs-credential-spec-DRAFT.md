@@ -98,7 +98,7 @@ The PKOC ID-OID is used for a PKOC (Public Key Open Credential) identifier.  The
 Arc 1.3.6.1.4.1.59685.8.6 is reserved for components that describe the proximity format of the Binary ID (1.3.6.1.4.1.59685.8.7). These components do not have a value associated.
 
 | Name | ID-OID     | Notes |
-|-----------------|------------|----------------------|------------|-------|
+|-----------------|------------|----------------------|
 | Prox ND| 1.3.6.1.4.1.59685.8.6.1  |Prox Format Not Defined|
 | H10301 | 1.3.6.1.4.1.59685.8.6.2  |Standard 26-bit format |
 | H10304 | 1.3.6.1.4.1.59685.8.6.3  |Like HID® with Facility Code|
