@@ -44,12 +44,11 @@ A OID and a Value separated by a ":"  Example:
 - Files containing PK-PACS data must be encoded in UTF-8
 
  **Examples**
-> Hexadecimal
-> "1.3.6.1.4.1.59685.8.1":"550e8400e29b41d4a716446655443211"
-> Binary
-> "1.3.6.1.4.1.59685.8.6.1":"10111101110110010000111100"
-> Text
-> "1.3.6.1.4.1.59685.8.16":"Taglio E2192-DF2  08-12-2025"
+```
+Hexadecimal  1.3.6.1.4.1.59685.8.1    = 550e8400e29b41d4a716446655443211
+Binary       1.3.6.1.4.1.59685.8.6.1  = 10111101110110010000111100
+Text         1.3.6.1.4.1.59685.8.16   = Taglio E2192-DF2 08-12-2025
+```
 
 # PK-PACS Credential IDs
 PK-PACS specifies a set of OIDs to represent legacy Credential IDs commonly used by current PACS systems. OIDs that represent card identifiers are known as ID-OIDs to distinguish them from any other OIDs in the credential. There are ID-OIDs for different types of card identifiers, and a single Card Credential can have multiple ID-OIDs.
