@@ -1,7 +1,7 @@
 # PK-PACS - Credential Specification
 
-Draft v1.0.6
-November 20, 2025
+Draft v1.0.8
+March 13, 2026
 
 # Copyright Notice
 
@@ -44,12 +44,11 @@ A OID and a Value separated by a ":"  Example:
 - Files containing PK-PACS data must be encoded in UTF-8
 
  **Examples**
-> Hexadecimal
-> "1.3.6.1.4.1.59685.8.1":"550e8400e29b41d4a716446655443211"
-> Binary
-> "1.3.6.1.4.1.59685.8.6.1":"10111101110110010000111100"
-> Text
-> "1.3.6.1.4.1.59685.8.16":"Taglio E2192-DF2  08-12-2025"
+```
+Hexadecimal  1.3.6.1.4.1.59685.8.1    = 550e8400e29b41d4a716446655443211
+Binary       1.3.6.1.4.1.59685.8.6.1  = 10111101110110010000111100
+Text         1.3.6.1.4.1.59685.8.16   = Taglio E2192-DF2 08-12-2025
+```
 
 # PK-PACS Credential IDs
 PK-PACS specifies a set of OIDs to represent legacy Credential IDs commonly used by current PACS systems. OIDs that represent card identifiers are known as ID-OIDs to distinguish them from any other OIDs in the credential. There are ID-OIDs for different types of card identifiers, and a single Card Credential can have multiple ID-OIDs.
@@ -89,16 +88,16 @@ The PKOC ID-OID is used for a PKOC (Public Key Open Credential) identifier.  The
 | 7ByteUID| 1.3.6.1.4.1.59685.8.3  |Hexadecimal    | 7| ISO 14443 UID such as DESFIRE® |
 | 10ByteUID   | 1.3.6.1.4.1.59685.8.5  |Hexadecimal    | 10|ISO 14443 UID |
 | BinaryID| 1.3.6.1.4.1.59685.8.7| Binary | Var ≤25| ID of any bit length |
-| CardInfo        | 1.3.6.1.4.1.59685.8.8  | Text       | 14| Human-readable Card Specific Info |
-| PKOC            | 1.3.6.1.4.1.59685.8.9 |Hexadecimal    | 32| Full ECC-P256 Public Key |
-| CardType       |1.3.6.1.4.1.59685.8.16 | Text| Var ≤64| Human-readable Card Type, Order Info or SKU |
+| CardInfo        | 1.3.6.1.4.1.59685.8.8  | Text       | 14| Human-readable card specific Info |
+| PKOC            | 1.3.6.1.4.1.59685.8.9 |Hexadecimal    | 32| PSIA PKOC identifier derived from public key |
+| CardType       |1.3.6.1.4.1.59685.8.16 | Text| Var ≤64| Human-readable card type, order number or SKU |
 
 ## Table 1B: PK-PACS Proximity Formats
 
 Arc 1.3.6.1.4.1.59685.8.6 is reserved for components that describe the proximity format of the Binary ID (1.3.6.1.4.1.59685.8.7). These components do not have a value associated.
 
 | Name | ID-OID     | Notes |
-|-----------------|------------|----------------------|------------|-------|
+|-----------------|------------|----------------------|
 | Prox ND| 1.3.6.1.4.1.59685.8.6.1  |Prox Format Not Defined|
 | H10301 | 1.3.6.1.4.1.59685.8.6.2  |Standard 26-bit format |
 | H10304 | 1.3.6.1.4.1.59685.8.6.3  |Like HID® with Facility Code|
